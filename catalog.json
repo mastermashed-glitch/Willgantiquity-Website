@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-11-28T16:22:12.587Z",
-  "localModifiedAt": 1795882932567,
+  "exportedAt": "2026-11-28T16:22:59.638Z",
+  "localModifiedAt": 1795882979618,
   "siteTheme": {
     "primary": "#122019",
     "secondary": "#1B2E24",
@@ -61,7 +61,7 @@
     "journalCardTitle": "Mission, Method, Pricing & Policy",
     "showroomTitle": "The Showroom",
     "heroPill": "Current Local Marketplace Events: (Upcoming)",
-    "navEthos": "Work Together",
+    "navEthos": "Additional Service",
     "navShowroom": "The Showroom",
     "navPurchase": "How to Purchase",
     "contactCardHeading": "Contact Me or Send an Inquiry",
@@ -72,7 +72,7 @@
     "inquiryHeading": "Purchase Inquiries",
     "inquiryLead": "Select one or more pieces below to generate a pre-formatted purchase request via email or copyable text/DM message.",
     "inquiryPre": "",
-    "navInquire": "Inquire & Contact",
+    "navInquire": "Inquire &amp; Contact",
     "step1Desc": "Explore our current showroom inventory. Click any item to review pictures, era, restoration notes, and other special details.",
     "step2Desc": "Select your item in the inquiry form below (or click \"Inquire to Purchase\" on any card). Let me know if you'd like to request a local pickup or visit my ebay link for \"eBay\" badged items to browse and purchase shippable items.",
     "step3Desc": "I'll confirm availability and send a total. Pay easily via Venmo Business or Cash and coordinate pickup.",
@@ -336,5 +336,5 @@
       "createdAt": 1710000004
     }
   ],
-  "ownerVault": "{\"v\":2,\"alg\":\"AES-256-GCM\",\"salt\":\"nVzPsJYum4S5dpQ+QFPxUw==\",\"iv\":\"0Hj3RXnEqZsLmFqH\",\"ct\":\"VxYkpo1iYj6X4qjU1c65HxO9roz92Lqtc+J+Erctmap6LsbfcWi3f3TXX8J1E72kEPrenAOt9inGsSTknQz+JuAZBNUFzgDgnRxxbPNg1UUblz1Pf7ypUmHZvLjFWMEO+uSwxw==\"}"
+  "ownerVault": "{\"v\":2,\"alg\":\"AES-256-GCM\",\"salt\":\"UINipC4ygZDZe0GVwZhdkg==\",\"iv\":\"JCFW5WhVnfiFn2Pk\",\"ct\":\"PBwOFN+UKTg1Nqn0K1gFWK/1mTI9STS74vePc/pZWhAJjhQv/spXRI4hqRoX4Rz+ptPfZFV0T/NWCP6IQmRB10mbF310xSW9rqfQlTQRzOBhoS0FJ8r0sUrDRN+P35Q+Nv/c7A==\"}"
 }
