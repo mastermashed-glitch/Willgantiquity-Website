@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-11-27T02:03:35.424Z",
-  "localModifiedAt": 1795745015402,
+  "exportedAt": "2026-11-28T16:22:12.587Z",
+  "localModifiedAt": 1795882932567,
   "siteTheme": {
     "primary": "#122019",
     "secondary": "#1B2E24",
@@ -81,7 +81,7 @@
     "formLabelDelivery": "Pickup",
     "ethosPre": "",
     "ethosHeading": "Additional Service",
-    "ethosLead": "Part of what I do is offer  a service to help go through and assess items (Ex: A loved ones home items or assets left behind) and help sell or give direction on ways to make money for clients and their families. There are no upfront costs! Profits for each item sold is split 50/50 after platform fees and taxes.",
+    "ethosLead": "Sell your items left behind - Let me do the work for you and help sell items left behind (Ex. loved ones that passed, vintage hoards, ext). No upfront costs at all and all sales split 50/50 after taxes/fees. Inquire below if interest.",
     "ethosCard1Title": "1. Non-Destructive Cleaning",
     "heroSourcingBtn": "Request Custom Sourcing / Inquire",
     "ethosCard1Desc": "When beneficial, a good cleaning with mineral spirits, ultra sonic bath, and or delicate paint stripping apply",
@@ -89,9 +89,14 @@
     "ethosCard3Desc": "I like to preserve original warm age patina and style while protecting surfaces for decades to come—using hand applied clear wax, linseed oils, and appropriate oil based rust preventatives.",
     "footerRightsText": "All Rights Reserved.",
     "emptyStateDesc": "We couldn't find any items matching your current filter or search criteria. Try resetting your filters or inquiring about custom sourcing.",
-    "newsletterBtnLabel": "Join Newsletter for New Arrivals"
+    "newsletterBtnLabel": "Join Newsletter for New Arrivals",
+    "name": "Willgantiquity Store",
+    "about": "Every piece in my showroom ranges from antique &amp; vintage household items to ecclectic collectors pieces and everything in-between. Check back for new finds and follow along for updates on inventory @willgantiquity and eBay links found below."
   },
-  "customAlignments": {},
+  "customAlignments": {
+    "name": "left",
+    "ethosLead": "left"
+  },
   "categories": [
     "Architectural Hardware",
     "Furniture & Woodwork",
@@ -331,5 +336,5 @@
       "createdAt": 1710000004
     }
   ],
-  "ownerVault": "{\"v\":2,\"alg\":\"AES-256-GCM\",\"salt\":\"rJZX68cUDZTVma3ACpMWpw==\",\"iv\":\"CaBMj5d8I9NCYHg+\",\"ct\":\"D3m5GErqTXbx1uCAMnAcL1i+kJajatlYhq9fdgHaZfyCkEkLVqmwnfcB/V/m+1Fv2GFR/PTXOBJxzBYlPT5esP6dBcLBn2+5JkTE60g4lZQcM8JKUB1U36EQi2KvnIXTijdW4A==\"}"
+  "ownerVault": "{\"v\":2,\"alg\":\"AES-256-GCM\",\"salt\":\"nVzPsJYum4S5dpQ+QFPxUw==\",\"iv\":\"0Hj3RXnEqZsLmFqH\",\"ct\":\"VxYkpo1iYj6X4qjU1c65HxO9roz92Lqtc+J+Erctmap6LsbfcWi3f3TXX8J1E72kEPrenAOt9inGsSTknQz+JuAZBNUFzgDgnRxxbPNg1UUblz1Pf7ypUmHZvLjFWMEO+uSwxw==\"}"
 }
