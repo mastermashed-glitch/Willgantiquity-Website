@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-04T15:44:55.235Z",
-  "publishedAt": 1796399095235,
-  "localModifiedAt": 1796399095221,
+  "exportedAt": "2026-12-04T15:45:42.311Z",
+  "publishedAt": 1796399142311,
+  "localModifiedAt": 1796399142301,
   "siteTheme": {
     "primary": "#122019",
     "secondary": "#1B2E24",
@@ -90,7 +90,8 @@
     "ethosCard3Desc": "I like to preserve original warm age patina and style while protecting surfaces for decades to come—using hand applied clear wax, linseed oils, and appropriate oil based rust preventatives.",
     "footerRightsText": "All Rights Reserved.",
     "emptyStateDesc": "We couldn't find any items matching your current filter or search criteria. Try resetting your filters or inquiring about custom sourcing.",
-    "newsletterBtnLabel": "Join the Newsletter and New Arrivals List"
+    "newsletterBtnLabel": "Join the Newsletter and New Arrivals List",
+    "ethosCard2Title": "2. Mechanical Revival test"
   },
   "customAlignments": {
     "ethosLead": "left"
