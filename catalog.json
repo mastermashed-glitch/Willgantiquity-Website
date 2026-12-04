@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-04T16:23:54.446Z",
-  "publishedAt": 1796401434446,
-  "localModifiedAt": 1796401434422,
+  "exportedAt": "2026-12-04T16:25:31.329Z",
+  "publishedAt": 1796401531329,
+  "localModifiedAt": 1796401531295,
   "publicRepo": {
     "owner": "mastermashed-glitch",
     "repo": "Willgantiquity-Website",
@@ -23,7 +23,7 @@
     "name": "Willgantiquity Store",
     "tagline": "Antiques, Vintage, Architectural Salvage & Restoration",
     "about": "Every piece in my showroom ranges from antique & vintage household items to ecclectic collectors pieces and everything in-between. Check back for new finds and follow along for updates on inventory @willgantiquity and eBay links found below.",
-    "announcement": "Inquire with me for 25% off eBay store this week!",
+    "announcement": "Inquire with me for 20% off eBay store this week!",
     "localSaleEnabled": false,
     "localSaleDate": "",
     "localSaleLocation": "",
@@ -96,9 +96,7 @@
     "ethosCard3Desc": "I like to preserve original warm age patina and style while protecting surfaces for decades to come—using hand applied clear wax, linseed oils, and appropriate oil based rust preventatives.",
     "footerRightsText": "All Rights Reserved.",
     "emptyStateDesc": "We couldn't find any items matching your current filter or search criteria. Try resetting your filters or inquiring about custom sourcing.",
-    "newsletterBtnLabel": "Join Newsletter for New Arrivals",
-    "name": "Willgantiquity Store",
-    "about": "Every piece in my showroom ranges from antique &amp; vintage household items to ecclectic collectors pieces and everything in-between. Check back for new finds and follow along for updates on inventory @willgantiquity and eBay links found below."
+    "newsletterBtnLabel": "Join Newsletter for New Arrivals"
   },
   "customAlignments": {
     "name": "left",
@@ -117,31 +115,31 @@
   "categorySales": {
     "Architectural Hardware": {
       "type": "percent",
-      "value": 25
+      "value": 20
     },
     "Furniture & Woodwork": {
       "type": "percent",
-      "value": 25
+      "value": 20
     },
     "Lighting & Lamps": {
       "type": "percent",
-      "value": 25
+      "value": 20
     },
     "Cast Iron & Metalware": {
       "type": "percent",
-      "value": 25
+      "value": 20
     },
     "Glassware & Collectibles": {
       "type": "percent",
-      "value": 25
+      "value": 20
     },
     "Art": {
       "type": "percent",
-      "value": 25
+      "value": 20
     },
     "Kitchen": {
       "type": "percent",
-      "value": 25
+      "value": 20
     }
   },
   "products": [
@@ -344,5 +342,5 @@
       "createdAt": 1710000004
     }
   ],
-  "ownerVault": "{\"v\":2,\"alg\":\"AES-256-GCM\",\"salt\":\"j16Hx4szgNPC3wzBOfFKuA==\",\"iv\":\"DyPvPtjaKNW0uEGI\",\"ct\":\"F8PSU5i7XRGvz1OkWLDlHRR8y0tJ2+YGqtpn560udp7UP9WWPkODZO3Wto3Ya3qpPVv7PUzSVkmkZSRTb/2efH8x+qjJDnNUlk4aaHuH1UUAo4JtltGZ8AGxKIWgff0wwOO72A==\"}"
+  "ownerVault": "{\"v\":2,\"alg\":\"AES-256-GCM\",\"salt\":\"mZK8xJbq/hf7DayHDMyAVw==\",\"iv\":\"iO1m+IH9QUJUv0uP\",\"ct\":\"z01/EHD4rIR4oWmEMUnLZR5l9bgCYLaBWfytu/6Gkml0TYrbVkImC6TTryIAGeGUvVZm0GJ13uiAUpf4CHxZq1eqMLy2uAElPAV7YzYpqmhuDTut5V6gDv6AxrGyRh0+lNr8iw==\"}"
 }
