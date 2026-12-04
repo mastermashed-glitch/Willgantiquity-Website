@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-11-24T19:52:23.801Z",
-  "localModifiedAt": 1795549943786,
+  "exportedAt": "2026-12-04T13:58:49.651Z",
+  "localModifiedAt": 1796392729641,
   "siteTheme": {
     "primary": "#122019",
     "secondary": "#1B2E24",
@@ -94,6 +94,7 @@
   "customAlignments": {
     "ethosLead": "left"
   },
+  "customFontSizes": {},
   "categories": [
     "Architectural Hardware",
     "Furniture & Woodwork",
@@ -233,7 +234,7 @@
       "id": "item-1794764716898",
       "title": "One-of-a-kind Cornelius Sullivan Original 19”x25” Study Studio Drawing/Sketch “Winona Reading”",
       "category": "Art",
-      "price": 600,
+      "price": 250,
       "status": "Available",
       "era": "1990s",
       "badge": "",
