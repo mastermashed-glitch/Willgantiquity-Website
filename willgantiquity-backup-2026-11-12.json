@@ -1,7 +1,13 @@
 {
-  "exportedAt": "2026-12-04T16:05:41.083Z",
-  "publishedAt": 1796400341083,
-  "localModifiedAt": 1796400341071,
+  "exportedAt": "2026-12-04T16:17:01.235Z",
+  "publishedAt": 1796401021235,
+  "localModifiedAt": 1796401021222,
+  "publicRepo": {
+    "owner": "mastermashed-glitch",
+    "repo": "Willgantiquity-Website",
+    "branch": "main",
+    "path": "willgantiquity-backup-2026-11-12.json"
+  },
   "siteTheme": {
     "primary": "#122019",
     "secondary": "#1B2E24",
